@@ -1,19 +1,12 @@
 class Solution {
 public:
     vector<int> findDisappearedNumbers(vector<int>& nums) {
-        int n = nums.size();
-        unordered_map<int,int> mp;
-
-        for(int i=0; i<n; i++){
-            mp[nums[i]]++;
-        }
         vector<int> ans;
-        for(int i=1 ; i<=n; i++){
-            if(mp.find(i)==mp.end()){
-                ans.push_back(i);
-            }
-        }
-
+        for(auto& c : nums) 
+            while(nums[c-1] != c) 
+				swap(c, nums[c-1]);               // swap till correct index place of c is not occupied by c itself
+        for(int i = 1; i <= size(nums); i++)
+            if(i != nums[i-1]) ans.push_back(i);  // correct index place of i is not occupied by i itself
         return ans;
     }
 };
