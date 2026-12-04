@@ -162,6 +162,7 @@ Poblem Solving in C++
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0175-combine-two-tables) |
 | [0197-rising-temperature](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0197-rising-temperature) |
 | [1757-recyclable-and-low-fat-products](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1757-recyclable-and-low-fat-products) |
 ## Depth-First Search
