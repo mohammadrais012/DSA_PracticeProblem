@@ -62,6 +62,7 @@ Poblem Solving in C++
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2575-find-the-divisibility-array-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -358,6 +359,7 @@ Poblem Solving in C++
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1441-build-an-array-with-stack-operations) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Counting
 |  |
@@ -381,6 +383,7 @@ Poblem Solving in C++
 | [2295-replace-elements-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3477-fruits-into-baskets-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
 |  |
 | ------- |
