@@ -21,6 +21,7 @@ Poblem Solving in C++
 | [0290-word-pattern](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0383-ransom-note) |
+| [0433-minimum-genetic-mutation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0433-minimum-genetic-mutation) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0508-most-frequent-subtree-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0508-most-frequent-subtree-sum) |
@@ -55,6 +56,7 @@ Poblem Solving in C++
 | [0257-binary-tree-paths](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0383-ransom-note) |
+| [0433-minimum-genetic-mutation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0433-minimum-genetic-mutation) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0567-permutation-in-string) |
@@ -203,6 +205,7 @@ Poblem Solving in C++
 | [0127-word-ladder](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0127-word-ladder) |
 | [0207-course-schedule](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0210-course-schedule-ii) |
+| [0433-minimum-genetic-mutation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0433-minimum-genetic-mutation) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0743-network-delay-time](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0785-is-graph-bipartite) |
@@ -506,4 +509,5 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
