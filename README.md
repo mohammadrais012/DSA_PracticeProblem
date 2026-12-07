@@ -64,6 +64,7 @@ Poblem Solving in C++
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -422,6 +423,7 @@ Poblem Solving in C++
 | [0516-longest-palindromic-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1143-longest-common-subsequence) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -433,6 +435,7 @@ Poblem Solving in C++
 | [0455-assign-cookies](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0860-lemonade-change) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2126-destroying-asteroids](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2126-destroying-asteroids) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Quicksort
