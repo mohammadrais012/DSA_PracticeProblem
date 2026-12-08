@@ -96,6 +96,7 @@ Poblem Solving in C++
 | [0016-3sum-closest](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0049-group-anagrams) |
+| [0136-single-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -489,6 +490,7 @@ Poblem Solving in C++
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0645-set-mismatch) |
