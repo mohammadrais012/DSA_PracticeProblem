@@ -150,6 +150,7 @@ Poblem Solving in C++
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
+| [3840-house-robber-v](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3840-house-robber-v) |
 ## Math
 |  |
 | ------- |
@@ -445,6 +446,7 @@ Poblem Solving in C++
 | [1143-longest-common-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1143-longest-common-subsequence) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3840-house-robber-v](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3840-house-robber-v) |
 ## Longest Common Subsequence
 |  |
 | ------- |
