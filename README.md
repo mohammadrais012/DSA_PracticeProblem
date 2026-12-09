@@ -151,6 +151,7 @@ Poblem Solving in C++
 | ------- |
 | [0002-add-two-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0007-reverse-integer) |
+| [0070-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0202-happy-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -431,6 +432,7 @@ Poblem Solving in C++
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 | [0516-longest-palindromic-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0516-longest-palindromic-subsequence) |
@@ -477,6 +479,7 @@ Poblem Solving in C++
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 ## Brute-Force Search
 |  |
