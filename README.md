@@ -43,6 +43,7 @@ Poblem Solving in C++
 | [2799-count-complete-subarrays-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2947-count-beautiful-substrings-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2947-count-beautiful-substrings-i) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
 ## String
 |  |
 | ------- |
@@ -73,6 +74,7 @@ Poblem Solving in C++
 | [2947-count-beautiful-substrings-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2947-count-beautiful-substrings-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -147,6 +149,7 @@ Poblem Solving in C++
 | [3477-fruits-into-baskets-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3477-fruits-into-baskets-ii) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
 ## Math
 |  |
 | ------- |
@@ -391,6 +394,7 @@ Poblem Solving in C++
 | [0992-subarrays-with-k-different-integers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0992-subarrays-with-k-different-integers) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
 ## Segment Tree
 |  |
 | ------- |
