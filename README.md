@@ -52,6 +52,7 @@ Poblem Solving in C++
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
