@@ -48,6 +48,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0049-group-anagrams) |
@@ -98,6 +99,7 @@ Poblem Solving in C++
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0041-first-missing-positive) |
@@ -483,6 +485,7 @@ Poblem Solving in C++
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 ## Memoization
 |  |
