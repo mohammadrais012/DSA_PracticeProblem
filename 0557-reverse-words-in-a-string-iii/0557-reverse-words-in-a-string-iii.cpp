@@ -1,23 +1,21 @@
 class Solution {
 public:
     string reverseWords(string s) {
-        int i=0;
+        int i = 0;
         int n = s.size();
-        string ans="";
-        while(i<n){
-            while(i<n && s[i]==' '){
-                ans+=" ";
+
+        while (i < n) {
+            int start = i;
+
+            while (i < n && s[i] != ' ') {
                 i++;
             }
-            string word="";
-            while(i<n && s[i]!=' '){
-                word+=s[i];
-                i++;
-            }
-            reverse(begin(word),end(word));
-            ans+=word;
+
+            reverse(s.begin() + start, s.begin() + i);
+
+            i++;
         }
 
-        return ans;
+        return s;
     }
 };
