@@ -54,6 +54,7 @@ Poblem Solving in C++
 | [0049-group-anagrams](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0076-minimum-window-substring) |
+| [0125-valid-palindrome](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0205-isomorphic-strings) |
@@ -264,6 +265,7 @@ Poblem Solving in C++
 | [0011-container-with-most-water](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0016-3sum-closest) |
+| [0125-valid-palindrome](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0202-happy-number) |
