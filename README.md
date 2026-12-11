@@ -57,6 +57,7 @@ Poblem Solving in C++
 | [0125-valid-palindrome](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
+| [0151-reverse-words-in-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0257-binary-tree-paths) |
@@ -269,6 +270,7 @@ Poblem Solving in C++
 | [0125-valid-palindrome](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0142-linked-list-cycle-ii) |
+| [0151-reverse-words-in-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0443-string-compression) |
