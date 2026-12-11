@@ -72,6 +72,7 @@ Poblem Solving in C++
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2575-find-the-divisibility-array-of-a-string) |
@@ -393,6 +394,7 @@ Poblem Solving in C++
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
 | [1441-build-an-array-with-stack-operations](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1441-build-an-array-with-stack-operations) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Counting
@@ -414,6 +416,7 @@ Poblem Solving in C++
 | ------- |
 | [1094-car-pooling](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1094-car-pooling) |
 | [1441-build-an-array-with-stack-operations](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1441-build-an-array-with-stack-operations) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1929-concatenation-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1929-concatenation-of-array) |
 | [2079-watering-plants](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2079-watering-plants) |
 | [2295-replace-elements-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2295-replace-elements-in-an-array) |
