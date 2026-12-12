@@ -117,6 +117,7 @@ Poblem Solving in C++
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0347-top-k-frequent-elements) |
@@ -209,6 +210,7 @@ Poblem Solving in C++
 | [0112-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0210-course-schedule-ii) |
 | [0257-binary-tree-paths](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0257-binary-tree-paths) |
@@ -230,6 +232,7 @@ Poblem Solving in C++
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0112-path-sum) |
 | [0127-word-ladder](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0127-word-ladder) |
+| [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0210-course-schedule-ii) |
 | [0433-minimum-genetic-mutation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0433-minimum-genetic-mutation) |
@@ -245,6 +248,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -497,6 +501,7 @@ Poblem Solving in C++
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Trie
