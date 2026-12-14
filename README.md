@@ -16,6 +16,7 @@ Poblem Solving in C++
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0242-valid-anagram) |
@@ -454,6 +455,7 @@ Poblem Solving in C++
 | [0002-add-two-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
@@ -557,6 +559,7 @@ Poblem Solving in C++
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0146-lru-cache) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -600,4 +603,8 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
