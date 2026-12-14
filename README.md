@@ -220,6 +220,7 @@ Poblem Solving in C++
 | [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0257-binary-tree-paths) |
 | [0508-most-frequent-subtree-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0508-most-frequent-subtree-sum) |
 | [0572-subtree-of-another-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0572-subtree-of-another-tree) |
@@ -243,6 +244,7 @@ Poblem Solving in C++
 | [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0226-invert-binary-tree) |
 | [0433-minimum-genetic-mutation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0433-minimum-genetic-mutation) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0743-network-delay-time](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0743-network-delay-time) |
@@ -355,6 +357,7 @@ Poblem Solving in C++
 | [0112-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0226-invert-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0257-binary-tree-paths) |
 | [0508-most-frequent-subtree-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0508-most-frequent-subtree-sum) |
 | [0572-subtree-of-another-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0572-subtree-of-another-tree) |
@@ -372,6 +375,7 @@ Poblem Solving in C++
 | [0112-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0226-invert-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0257-binary-tree-paths) |
 | [0508-most-frequent-subtree-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0508-most-frequent-subtree-sum) |
 | [0572-subtree-of-another-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0572-subtree-of-another-tree) |
