@@ -153,6 +153,7 @@ Poblem Solving in C++
 | [1695-maximum-erasure-value](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1695-maximum-erasure-value) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1929-concatenation-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1929-concatenation-of-array) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2079-watering-plants](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2079-watering-plants) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2126-destroying-asteroids) |
@@ -179,6 +180,7 @@ Poblem Solving in C++
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2947-count-beautiful-substrings-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2947-count-beautiful-substrings-i) |
 | [3360-stone-removal-game](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3360-stone-removal-game) |
@@ -580,6 +582,7 @@ Poblem Solving in C++
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2947-count-beautiful-substrings-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2947-count-beautiful-substrings-i) |
 ## Monotonic Stack
 |  |
@@ -589,4 +592,12 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
