@@ -136,6 +136,7 @@ Poblem Solving in C++
 | [0746-min-cost-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0904-fruit-into-baskets) |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0994-rotting-oranges) |
@@ -179,6 +180,7 @@ Poblem Solving in C++
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0202-happy-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -326,6 +328,7 @@ Poblem Solving in C++
 | [0455-assign-cookies](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0455-assign-cookies) |
 | [0475-heaters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0475-heaters) |
 | [0645-set-mismatch](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0645-set-mismatch) |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 | [1094-car-pooling](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1094-car-pooling) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -394,6 +397,7 @@ Poblem Solving in C++
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0743-network-delay-time) |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1094-car-pooling) |
 | [1514-path-with-maximum-probability](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1514-path-with-maximum-probability) |
@@ -417,6 +421,7 @@ Poblem Solving in C++
 | [0191-number-of-1-bits](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0347-top-k-frequent-elements) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 ## Stack
 |  |
 | ------- |
@@ -561,6 +566,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -631,4 +637,12 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
