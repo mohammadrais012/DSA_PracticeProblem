@@ -453,6 +453,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0146-lru-cache) |
@@ -462,6 +463,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
