@@ -154,6 +154,7 @@ Poblem Solving in C++
 | [1590-make-sum-divisible-by-p](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1590-make-sum-divisible-by-p) |
 | [1695-maximum-erasure-value](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1695-maximum-erasure-value) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
+| [1905-count-sub-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1905-count-sub-islands) |
 | [1929-concatenation-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1992-find-all-groups-of-farmland) |
@@ -236,6 +237,7 @@ Poblem Solving in C++
 | [1020-number-of-enclaves](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1905-count-sub-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1992-find-all-groups-of-farmland) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -260,6 +262,7 @@ Poblem Solving in C++
 | [1020-number-of-enclaves](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1905-count-sub-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1992-find-all-groups-of-farmland) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -271,6 +274,7 @@ Poblem Solving in C++
 | [0785-is-graph-bipartite](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1254-number-of-closed-islands) |
+| [1905-count-sub-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1905-count-sub-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
@@ -537,6 +541,7 @@ Poblem Solving in C++
 | [0994-rotting-oranges](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1254-number-of-closed-islands) |
+| [1905-count-sub-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Trie
