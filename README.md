@@ -153,6 +153,7 @@ Poblem Solving in C++
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1590-make-sum-divisible-by-p](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1590-make-sum-divisible-by-p) |
 | [1695-maximum-erasure-value](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1695-maximum-erasure-value) |
+| [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1905-count-sub-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1905-count-sub-islands) |
 | [1929-concatenation-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1929-concatenation-of-array) |
@@ -322,6 +323,7 @@ Poblem Solving in C++
 | [0287-find-the-duplicate-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0287-find-the-duplicate-number) |
 | [0475-heaters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0475-heaters) |
 | [1004-max-consecutive-ones-iii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1004-max-consecutive-ones-iii) |
+| [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3477-fruits-into-baskets-ii) |
@@ -339,6 +341,7 @@ Poblem Solving in C++
 | [0973-k-closest-points-to-origin](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0973-k-closest-points-to-origin) |
 | [1094-car-pooling](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1094-car-pooling) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2126-destroying-asteroids) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -508,6 +511,7 @@ Poblem Solving in C++
 | [0746-min-cost-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1143-longest-common-subsequence) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3840-house-robber-v](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3840-house-robber-v) |
 ## Longest Common Subsequence
