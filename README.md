@@ -147,6 +147,7 @@ Poblem Solving in C++
 | [0994-rotting-oranges](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1019-next-greater-node-in-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1019-next-greater-node-in-linked-list) |
 | [1020-number-of-enclaves](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1094-car-pooling) |
@@ -457,6 +458,7 @@ Poblem Solving in C++
 | [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
 | [0739-daily-temperatures](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0739-daily-temperatures) |
+| [1019-next-greater-node-in-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1019-next-greater-node-in-linked-list) |
 | [1441-build-an-array-with-stack-operations](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1441-build-an-array-with-stack-operations) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -502,6 +504,7 @@ Poblem Solving in C++
 | [0146-lru-cache](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0876-middle-of-the-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1019-next-greater-node-in-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -645,6 +648,7 @@ Poblem Solving in C++
 | [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
 | [0739-daily-temperatures](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0739-daily-temperatures) |
+| [1019-next-greater-node-in-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1019-next-greater-node-in-linked-list) |
 ## Cartesian Tree
 |  |
 | ------- |
