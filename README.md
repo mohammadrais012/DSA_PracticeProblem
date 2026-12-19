@@ -132,6 +132,7 @@ Poblem Solving in C++
 | [0475-heaters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
@@ -452,6 +453,7 @@ Poblem Solving in C++
 | [0094-binary-tree-inorder-traversal](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
 | [1441-build-an-array-with-stack-operations](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1441-build-an-array-with-stack-operations) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
@@ -638,6 +640,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
 ## Cartesian Tree
 |  |
