@@ -137,6 +137,7 @@ Poblem Solving in C++
 | [0645-set-mismatch](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
 | [0724-find-pivot-index](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0904-fruit-into-baskets) |
@@ -455,6 +456,7 @@ Poblem Solving in C++
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
+| [0739-daily-temperatures](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0739-daily-temperatures) |
 | [1441-build-an-array-with-stack-operations](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1441-build-an-array-with-stack-operations) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -642,6 +644,7 @@ Poblem Solving in C++
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
+| [0739-daily-temperatures](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0739-daily-temperatures) |
 ## Cartesian Tree
 |  |
 | ------- |
