@@ -80,6 +80,7 @@ Poblem Solving in C++
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1844-replace-all-digits-with-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2575-find-the-divisibility-array-of-a-string) |
@@ -164,6 +165,7 @@ Poblem Solving in C++
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1905-count-sub-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1905-count-sub-islands) |
 | [1929-concatenation-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1992-find-all-groups-of-farmland) |
@@ -323,6 +325,7 @@ Poblem Solving in C++
 | [0557-reverse-words-in-a-string-iii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
