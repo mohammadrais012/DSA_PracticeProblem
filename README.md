@@ -89,6 +89,7 @@ Poblem Solving in C++
 | [2947-count-beautiful-substrings-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2947-count-beautiful-substrings-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3798-largest-even-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3798-largest-even-number) |
 | [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
