@@ -122,6 +122,7 @@ Poblem Solving in C++
 | [0016-3sum-closest](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0049-group-anagrams) |
+| [0084-largest-rectangle-in-histogram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0084-largest-rectangle-in-histogram) |
 | [0128-longest-consecutive-sequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
@@ -466,6 +467,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
@@ -663,6 +665,7 @@ Poblem Solving in C++
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
@@ -722,4 +725,8 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
