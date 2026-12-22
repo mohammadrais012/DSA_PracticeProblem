@@ -45,6 +45,7 @@ Poblem Solving in C++
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2947-count-beautiful-substrings-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2947-count-beautiful-substrings-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
 ## String
@@ -88,6 +89,7 @@ Poblem Solving in C++
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2678-number-of-senior-citizens](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2678-number-of-senior-citizens) |
 | [2947-count-beautiful-substrings-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2947-count-beautiful-substrings-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3798-largest-even-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3798-largest-even-number) |
@@ -367,6 +369,7 @@ Poblem Solving in C++
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2126-destroying-asteroids) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Topological Sort
 |  |
 | ------- |
@@ -484,6 +487,7 @@ Poblem Solving in C++
 | [0383-ransom-note](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0383-ransom-note) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0992-subarrays-with-k-different-integers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0992-subarrays-with-k-different-integers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
@@ -561,6 +565,7 @@ Poblem Solving in C++
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2126-destroying-asteroids](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2126-destroying-asteroids) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
