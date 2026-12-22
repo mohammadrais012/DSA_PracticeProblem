@@ -123,6 +123,7 @@ Poblem Solving in C++
 | [0041-first-missing-positive](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0049-group-anagrams) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0128-longest-consecutive-sequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
@@ -468,6 +469,7 @@ Poblem Solving in C++
 | ------- |
 | [0020-valid-parentheses](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
@@ -541,6 +543,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 | [0410-split-array-largest-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0410-split-array-largest-sum) |
@@ -585,6 +588,7 @@ Poblem Solving in C++
 ## Matrix
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1020-number-of-enclaves) |
@@ -666,6 +670,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
