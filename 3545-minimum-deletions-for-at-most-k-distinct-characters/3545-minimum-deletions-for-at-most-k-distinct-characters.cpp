@@ -9,6 +9,7 @@ public:
         }
         priority_queue<pair<int,char>, vector<pair<int,char>>, greater<pair<int,char>>>pq;
         int sum=0;
+        if(mp.size()==k) return 0;
         for(auto it: mp){
             pq.push({it.second,it.first});
             if(pq.size()>k){
