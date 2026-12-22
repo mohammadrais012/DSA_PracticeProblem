@@ -131,6 +131,7 @@ Poblem Solving in C++
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0209-minimum-size-subarray-sum) |
+| [0221-maximal-square](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0221-maximal-square) |
 | [0287-find-the-duplicate-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0410-split-array-largest-sum) |
@@ -546,6 +547,7 @@ Poblem Solving in C++
 | [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
+| [0221-maximal-square](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0221-maximal-square) |
 | [0410-split-array-largest-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0410-split-array-largest-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0746-min-cost-climbing-stairs) |
@@ -590,6 +592,7 @@ Poblem Solving in C++
 | ------- |
 | [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0221-maximal-square) |
 | [0994-rotting-oranges](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1254-number-of-closed-islands) |
