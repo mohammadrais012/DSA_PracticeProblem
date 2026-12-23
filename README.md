@@ -473,6 +473,7 @@ Poblem Solving in C++
 | [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0503-next-greater-element-ii) |
 | [0654-maximum-binary-tree](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0654-maximum-binary-tree) |
@@ -642,6 +643,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0155-min-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
