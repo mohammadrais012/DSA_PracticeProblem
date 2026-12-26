@@ -48,6 +48,7 @@ Poblem Solving in C++
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
+| [3842-toggle-light-bulbs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -194,6 +195,7 @@ Poblem Solving in C++
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3839-number-of-prefix-connected-groups](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3839-number-of-prefix-connected-groups) |
 | [3840-house-robber-v](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3840-house-robber-v) |
+| [3842-toggle-light-bulbs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -373,6 +375,7 @@ Poblem Solving in C++
 | [2126-destroying-asteroids](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2126-destroying-asteroids) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3842-toggle-light-bulbs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -513,6 +516,7 @@ Poblem Solving in C++
 | [3360-stone-removal-game](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3477-fruits-into-baskets-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3842-toggle-light-bulbs) |
 ## Ordered Set
 |  |
 | ------- |
