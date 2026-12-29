@@ -60,6 +60,7 @@ Poblem Solving in C++
 | [0038-count-and-say](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0058-length-of-last-word) |
+| [0072-edit-distance](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0127-word-ladder) |
@@ -549,6 +550,7 @@ Poblem Solving in C++
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
