@@ -78,6 +78,7 @@ Poblem Solving in C++
 | [0557-reverse-words-in-a-string-iii](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0567-permutation-in-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1078-occurrences-after-bigram](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1078-occurrences-after-bigram) |
 | [1143-longest-common-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
