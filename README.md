@@ -39,6 +39,7 @@ Poblem Solving in C++
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1590-make-sum-divisible-by-p](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1590-make-sum-divisible-by-p) |
 | [1695-maximum-erasure-value](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1695-maximum-erasure-value) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2295-replace-elements-in-an-array) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -87,6 +88,7 @@ Poblem Solving in C++
 | [1859-sorting-the-sentence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1859-sorting-the-sentence) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2575-find-the-divisibility-array-of-a-string) |
@@ -181,6 +183,7 @@ Poblem Solving in C++
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2079-watering-plants](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2079-watering-plants) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2104-sum-of-subarray-ranges) |
@@ -498,6 +501,7 @@ Poblem Solving in C++
 | [0383-ransom-note](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0383-ransom-note) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0992-subarrays-with-k-different-integers](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/3746-minimum-string-length-after-balanced-removals) |
