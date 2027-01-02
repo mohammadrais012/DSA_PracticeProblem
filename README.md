@@ -73,6 +73,7 @@ Poblem Solving in C++
 | [0257-binary-tree-paths](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0383-ransom-note) |
+| [0392-is-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0392-is-subsequence) |
 | [0433-minimum-genetic-mutation](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0433-minimum-genetic-mutation) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0443-string-compression) |
@@ -339,6 +340,7 @@ Poblem Solving in C++
 | [0151-reverse-words-in-a-string](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0287-find-the-duplicate-number) |
+| [0392-is-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0455-assign-cookies) |
 | [0475-heaters](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0475-heaters) |
@@ -562,6 +564,7 @@ Poblem Solving in C++
 | [0124-binary-tree-maximum-path-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0139-word-break](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0139-word-break) |
 | [0221-maximal-square](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0221-maximal-square) |
+| [0392-is-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0410-split-array-largest-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/mohammadrais012/DSA_PracticeProblem/tree/master/0746-min-cost-climbing-stairs) |
